@@ -110,18 +110,18 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@babel/core@npm:^8.1.7":
-  version: 8.1.7
-  resolution: "@babel/core@npm:8.1.7"
+"@babel/core@npm:^8.1.8":
+  version: 8.1.8
+  resolution: "@babel/core@npm:8.1.8"
   dependencies:
-    "@babel/code-frame": "npm:^8.1.5"
-    "@babel/generator": "npm:^8.1.7"
+    "@babel/code-frame": "npm:^8.1.8"
+    "@babel/generator": "npm:^8.1.8"
     "@babel/helper-compilation-targets": "npm:^8.1.5"
-    "@babel/helpers": "npm:^8.1.7"
-    "@babel/parser": "npm:^8.1.7"
+    "@babel/helpers": "npm:^8.1.8"
+    "@babel/parser": "npm:^8.1.8"
     "@babel/template": "npm:^8.1.5"
-    "@babel/traverse": "npm:^8.1.7"
-    "@babel/types": "npm:^8.1.6"
+    "@babel/traverse": "npm:^8.1.8"
+    "@babel/types": "npm:^8.1.8"
     "@types/convert-source-map": "npm:^2.0.0"
     "@types/gensync": "npm:^1.0.5"
     convert-source-map: "npm:^2.0.0"
@@ -131,7 +131,7 @@ __metadata:
     json5: "npm:^2.2.3"
     obug: "npm:^3.0.0"
     verkit: "npm:^0.5.0"
-  checksum: 10c0/f032ed0084991eb0a819f7ace301a4701119970431c724488e88df2fe09cf380825fb3361e465ecb5a2608a2b6335c79b859d2b6e69dcebaa56262777a97df4a
+  checksum: 10c0/c45cd974e77b2a95e7ff2a249d15293a7c8275dfd7a425d3d957bf141332b7bef63226200a403e9bf072eb2529a90da61ac908d626509424c6c566c2078d49c3
   languageName: node
   linkType: hard
 
@@ -175,7 +175,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@babel/generator@npm:^8.1.7, @babel/generator@npm:^8.1.8":
+"@babel/generator@npm:^8.1.8":
   version: 8.1.9
   resolution: "@babel/generator@npm:8.1.9"
   dependencies:
@@ -561,7 +561,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@babel/helpers@npm:^8.1.7":
+"@babel/helpers@npm:^8.1.8":
   version: 8.1.8
   resolution: "@babel/helpers@npm:8.1.8"
   dependencies:
@@ -625,7 +625,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@babel/parser@npm:^8.1.7, @babel/parser@npm:^8.1.8, @babel/parser@npm:^8.1.9":
+"@babel/parser@npm:^8.1.8, @babel/parser@npm:^8.1.9":
   version: 8.1.9
   resolution: "@babel/parser@npm:8.1.9"
   dependencies:
@@ -1551,7 +1551,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@babel/traverse@npm:^8.1.7":
+"@babel/traverse@npm:^8.1.8":
   version: 8.1.8
   resolution: "@babel/traverse@npm:8.1.8"
   dependencies:
@@ -1607,7 +1607,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@babel/types@npm:^8.1.6, @babel/types@npm:^8.1.8":
+"@babel/types@npm:^8.1.8":
   version: 8.1.8
   resolution: "@babel/types@npm:8.1.8"
   dependencies:
@@ -3723,7 +3723,7 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "dash_grocery@workspace:."
   dependencies:
-    "@babel/core": "npm:^8.1.7"
+    "@babel/core": "npm:^8.1.8"
     "@babel/eslint-parser": "npm:^8.0.7"
     "@babel/preset-env": "npm:^8.0.7"
     "@babel/preset-react": "npm:^8.0.1"
